@@ -1,0 +1,11 @@
+syntax ="proto3"
+
+service DataService{
+    rpc SenData (Empty) returns (DataResponse);
+}
+
+message Empty{}
+
+message DataResponse{
+    string data = 1;
+}
